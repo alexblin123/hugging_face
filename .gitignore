@@ -1,0 +1,6 @@
+bert_results/
+__pycache__/
+.ipynb_checkpoints/
+
+.env
+*.token
